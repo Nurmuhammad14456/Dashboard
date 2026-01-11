@@ -88,9 +88,13 @@ const App = () => {
       {/* main area  */}
       <main className='flex-1'>
         <header className='bg-white flex justify-between p-4 dark:bg-gray-900 shadow dark:text-white'>
-          <button className='lg:hidden dark:text-white' onClick={() => setSeidbarOpen(false)}>
+          <button
+            className="lg:hidden dark:text-white"
+            onClick={() => setSeidbarOpen(!seidbarOpen)}
+          >
             <FaBars size={24} />
           </button>
+
           <h1 className=' text-xl font-bold'>Dashboard</h1>
           <div className='bg-gray-400 w-10 h-10 rounded-full'>
 
